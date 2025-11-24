@@ -1,0 +1,21 @@
+{
+  "name": "ttttt",
+  "version": "1.0.0",
+  "description": "",
+  "main": "firebaseConfig.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "firebase-admin": "^13.6.0",
+    "multer": "^2.0.2",
+    "serverless-http": "^4.0.0"
+  }
+}
